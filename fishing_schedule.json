@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-16 23:50:46",
+    "last_update": "2026-12-17 04:54:32",
     "boat_info": {
         "M-selection": {
             "area": "糸島",
@@ -240,7 +240,7 @@
                 {
                     "date": "1月24日",
                     "status": "×",
-                    "detail": "ジギングチャーター / MONJAMARU予約状況"
+                    "detail": "ジギングチャーター"
                 }
             ]
         },
@@ -1127,8 +1127,8 @@
                 },
                 {
                     "date": "12月22日",
-                    "status": "○",
-                    "detail": "募集中"
+                    "status": "△",
+                    "detail": "７名様募集中"
                 },
                 {
                     "date": "12月23日",
