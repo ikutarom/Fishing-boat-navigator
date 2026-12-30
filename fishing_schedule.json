@@ -1,5 +1,5 @@
 {
-    "last_update": "2026-12-29 18:35:51",
+    "last_update": "2026-12-30 00:11:36",
     "boat_info": {
         "M-selection": {
             "area": "糸島",
@@ -1081,16 +1081,6 @@
         },
         "GOD": {
             "data": [
-                {
-                    "date": "12月30日",
-                    "status": "○",
-                    "detail": "SOLD OUT / 12月 30日 (水曜日)、今日 / 終日"
-                },
-                {
-                    "date": "12月30日",
-                    "status": "×",
-                    "detail": "チャーター"
-                },
                 {
                     "date": "12月31日",
                     "status": "○",
